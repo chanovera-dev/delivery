@@ -1,0 +1,51 @@
+.site-main {    
+    & header.block {
+        & .content {
+            padding: 100px 0 100px;
+
+            & .page-title {
+                padding: 0;
+            }
+
+            & .subtitle {
+                font-size: var(--wp--preset--font-size--large);
+                font-weight: 400;
+                text-align: center;
+                max-width: 960px;
+                line-height: 1.7;
+                margin-inline: auto;
+            }
+        }
+    }
+
+    & .block.about-exports {
+        & .content {
+            padding: 40px 0;
+            gap: 40px;
+            display: grid;
+
+            & div {
+                & h3 {
+                    font-weight: 500;
+                    margin-bottom: 1.2rem;
+                }
+            }
+        }
+    }
+
+    & .block.container--posts {
+        & .content {
+            padding-bottom: 40px;
+        }
+    }
+}
+
+@media (width >= 1024px) {
+    .site-main {
+        & .block.about-exports {
+            & .content {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+    }
+}

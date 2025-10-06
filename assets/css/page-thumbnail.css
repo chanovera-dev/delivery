@@ -1,0 +1,36 @@
+.site-main {
+    & header.block {   
+        & .background-hero {
+            position: absolute;
+            width: 100%;
+            height: 120%;
+            object-fit: cover;
+            filter: brightness(.5);
+            z-index: 0;
+        }
+
+        & .content {
+            & .page-title {
+                color: var(--wp--preset--color--white);
+            }
+
+            & .subtitle {
+                color: var(--wp--preset--color--white);
+            }
+
+            & .date.category {
+                color: var(--wp--preset--color--white);
+            }
+
+            & .breadcrumbs {
+                color: var(--wp--preset--color--white);
+                fill: var(--wp--preset--color--white);
+                background-color: #0000007c;
+                backdrop-filter: blur(10px);
+                padding: 10px 15px;
+                border-radius: 6px;
+                margin-bottom: 10px;
+            }
+        }
+    }
+}

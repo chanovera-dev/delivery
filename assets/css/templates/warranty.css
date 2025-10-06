@@ -1,0 +1,212 @@
+.site-main {    
+    & header.block {
+        & .content {
+            padding: 100px 0 100px;
+
+            & .page-title {
+                padding: 0;
+            }
+
+            & .subtitle {
+                font-size: var(--wp--preset--font-size--large);
+                font-weight: 400;
+                text-align: center;
+                max-width: 960px;
+                line-height: 1.7;
+                margin-inline: auto;
+            }
+        }
+    }
+
+    & .block.services {
+        & .content {
+            width: 100%;
+
+            & .container {
+                & .slideshow-wrapper {
+                    position: relative;
+                    z-index: 1;
+                    overflow: hidden;
+                    width: 100svw;
+
+                    & .slideshow {
+                        display: flex;
+
+                        & .service {
+                            position: relative;
+
+                            & .service-background {
+                                position: absolute;
+                                top: 0;
+                                left: 0;
+                                width: 100%;
+                                height: 100%;
+                                z-index: 0;
+                                object-fit: cover;
+                            }
+
+                            & .backdrop {
+                                position: absolute;
+                                top: 0;
+                                left: 0;
+                                width: 100%;
+                                height: 100%;
+                                z-index: 1;
+                                background-color: #be1313f2;
+                            }
+
+                            & .service__content {
+                                position: relative;
+                                z-index: 2;
+                                width: min(100% - 40px, 960px);
+                                margin-inline: auto;
+                                color: var(--wp--preset--color--white);
+                                padding: 120px 0;
+
+                                > * {
+                                    max-width: 600px;
+                                }
+
+                                & .service-title {
+                                    font-size: var(--wp--preset--font-size--xx-large);
+                                    font-weight: 600;
+                                    margin-bottom: 3rem;
+                                    position: relative;
+
+                                    &:after {
+                                        position: absolute;
+                                        content: '';
+                                        left: 0;
+                                        bottom: -1rem;
+                                        width: 100px;
+                                        height: 4px;
+                                        background-color: var(--wp--preset--color--yellow);
+                                    }
+                                }
+
+                                & .service-content {
+                                    line-height: 1.7;
+
+                                    & p:not(:last-child) {
+                                        margin-bottom: 1lh;
+                                    }
+                                }
+
+                                & .service-link {
+                                    margin-top: 2rem;
+                                    color: var(--wp--preset--color--yellow);
+                                    fill: var(--wp--preset--color--yellow);
+                                    font-weight: 600;
+                                    text-transform: uppercase;
+                                    letter-spacing: 2px;
+                                    display: inline-flex;
+                                    align-items: center;
+                                    gap: 7px;
+                                    transition: gap .3s ease-in-out;
+
+                                    &:hover {
+                                        gap: 13px;
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    & .slideshow-bullets-wrapper {
+                        width: 100%;
+                        position: absolute; 
+                        left: 0;
+                        bottom: 0; 
+                        z-index: 2;
+
+                        .slideshow-buttons-wrapper {
+                            width: min(100% - 40px, 960px);
+                            margin-inline: auto;
+                            display: flex;
+
+                            & :is(.slideshow-prev,.slideshow-next) {
+                                transform: translateY(-38px);
+                                display: grid;
+                                place-content: center;
+                                width: 64px;
+                                height: 64px;
+                                border: none;
+                                background-color: transparent;
+                                border: 1px solid #ffffff7c;
+                                transition: background-color .3s ease-in-out, opacity .3s ease-in-out, border-color .3s ease-in-out;
+
+                                &:hover {
+                                    border-color: var(--wp--preset--color--white);
+                                    background-color: #0d0729f2;
+                                    cursor: pointer;
+                                }
+
+                                & svg {
+                                    fill: var(--wp--preset--color--white);
+                                }
+                            }
+
+                            & .slideshow-prev {
+                                margin-left: auto;
+                            }
+                        }
+
+                        & .slideshow-bullets {
+                            width: min(100% - 40px, 960px);
+                            padding-left: 0;
+                            background-color:transparent;
+                            display: flex; 
+                            gap: 20px; 
+                            margin-inline: auto; 
+                            list-style: none; 
+                            border-radius: 9px;
+
+                            & .slideshow-bullet {
+                                width: 13px; 
+                                height: 13px; 
+                                border-radius: 50%; 
+                                background-color: transparent;
+                                border: 2px solid var(--wp--preset--color--white);
+                                cursor:pointer;
+
+                                &.active {
+                                    background-color: var(--wp--preset--color--white);
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .block.testimonials {
+        & .container.content {
+            & .slideshow-wrapper {
+                & .slideshow {
+                    & .testimony {
+                        padding-top: 50px !important;
+                        & .testimony-name {
+                            display: grid;
+
+                            &:before {
+                                content: "\2605 \2605 \2605 \2605 \2605";
+                                color: var(--wp--preset--color--bullet);
+                                letter-spacing: 10px;
+                                margin-bottom: 1.2rem;
+                            }
+                        }
+
+                        &.active {
+                            & .testimony-name {
+                                &:before {
+                                    color: gold;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

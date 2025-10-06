@@ -1,0 +1,101 @@
+:root {
+    /* hero */
+    --width--img--hero--slideshow: 100%;
+    --max-width--img--hero--slideshow: 500px;
+    --display--card-button--hero--slideshow: flex;
+    --opacity--card-btns--slideshow: 1;
+    --position--card-nav--hero--slideshow: relative;
+    --bottom--card-nav--hero--slideshow: 0;
+    --width--card-nav--hero--slideshow: 100%;
+
+    /* frontpage posts */
+    --post-columns: 1fr;
+    --padding-posts: 20px 1fr;
+    --font-size--title-section--posts-frontpage: 18px;
+    --min-height--slideshow-events: 100svw;
+    --font-size--title--slideshow--posts: 26px;
+    --max-width--event-title: 100%;
+    --opacity--card-btns--slideshow: 1;
+
+    /* supply chain */
+    --columns--assets--supply-chain: 1fr;
+
+    /* about us frontpage */
+    --about-us-columns: 1fr;
+    --about-cards--columns: 1fr;
+    --border-top--about-us--cards: 1px solid #f0f0f0;
+    --border-left--about-us--cards: none;
+    --flex-direction--request-quote: column;
+    --text-align--request-quote: center;
+    --margin-left--request-quote--btn: 0;
+
+    /* footer */
+    --columns--top-footer: 1fr;
+    --gap--top-footer: 20px;
+}
+
+@media (width < 1023px) {
+    :root {
+        /* hero */
+        --display--card-button--hero--slideshow: none;
+    }
+}
+
+@media (width >= 1024px) {
+    :root {
+        /* frontpage posts */
+        --post-columns: 1fr 1fr;
+
+         /* supply chain */
+        --columns--assets--supply-chain: repeat(2, 1fr);
+
+        /* footer */
+        --columns--top-footer: 1fr 1fr;
+    }
+}
+
+@media (width >= 1200px) {
+    :root {
+        /* hero */
+        --opacity--card-btns--slideshow: 0;
+
+        /* frontpage posts */
+        --padding-posts: 1fr 2fr;
+        --max-width--event-title: 50%;
+        --opacity--card-btns--slideshow: 0;
+
+        /* supply chain */
+        --columns--assets--supply-chain: repeat(4, 1fr);
+
+        /* about us frontpage */
+        --about-us-columns: 1fr 1fr;
+        --border-top--about-us--cards: none;
+        --border-left--about-us--cards: 1px solid #f0f0f0;
+
+        /* footer */
+        --gap--top-footer: 40px;
+    }
+}
+
+@media (width > 1366px) {
+    :root {
+        /* hero */
+        --position--card-nav--hero--slideshow: absolute;
+        --bottom--card-nav--hero--slideshow: 93px;
+        --width--card-nav--hero--slideshow: 200px;
+
+        /* frontpage posts */
+        --font-size--title-section--posts-frontpage: 30px;
+        --min-height--slideshow-events: 500px;
+        --font-size--title--slideshow--posts: 36px;
+
+        /* about us frontpage */
+         --about-cards--columns: 1fr 1fr;
+         --flex-direction--request-quote: row;
+         --text-align--request-quote: left;
+         --margin-left--request-quote--btn: auto;
+
+         /* footer */
+         --columns--top-footer: repeat(4, 1fr);
+    }
+}

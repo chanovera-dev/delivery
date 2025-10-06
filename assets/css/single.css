@@ -1,0 +1,56 @@
+.site-main {
+    & header.block {
+        position: relative;
+        overflow: hidden;
+        background-color: #f6f6f6;
+
+        & .content {
+            position: relative;
+            z-index: 1;
+
+            & .page-title {
+                padding: 100px 0 50px;
+                text-align: center;
+                font-weight: 500;
+                line-height: 1.6;
+            }
+
+            & .date.category {
+                text-align: center;
+                padding-bottom: 30px;
+
+                & .post-categories {
+                    padding-left: 0;
+                    list-style: none;
+                    display: inline;
+                    
+                    & li {
+                        display: inline;
+                    }
+                }
+            }
+        }
+    }
+
+    .block {
+        & .content.is-layout-constrained {
+            padding: 50px 0;
+        }
+
+        & .content.content-comments {
+            padding-bottom: 50px;
+        }
+    }
+
+    .block.container--posts {
+        margin-bottom: 50px;
+
+        & .content.related-posts--title {
+            grid-template-columns: 1fr;
+
+            & h2 {
+                margin-bottom: 1.2rem;
+            }
+        }
+    }
+}
